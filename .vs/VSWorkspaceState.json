@@ -1,8 +1,14 @@
 {
   "ExpandedNodes": [
     "",
+    "\\.angular\\cache",
+    "\\.angular\\cache\\20.3.26",
+    "\\.angular\\cache\\20.3.26\\dev-learning-hub-frontend",
+    "\\.angular\\cache\\20.3.26\\dev-learning-hub-frontend\\vite",
+    "\\.angular\\cache\\20.3.26\\dev-learning-hub-frontend\\vite\\deps",
     "\\src",
     "\\src\\app"
   ],
+  "SelectedNode": "\\src\\app\\app.html",
   "PreviewInSolutionExplorer": false
 }

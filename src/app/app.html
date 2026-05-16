@@ -32,4 +32,21 @@
     }
   </div>
 
+  <div style="border: 2px dashed #3498db; padding: 20px; border-radius: 8px; margin-top: 30px; background: #ffffff; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
+    <h3 style="color: #2c3e50; margin-top: 0; margin-bottom: 15px;">Thêm câu hỏi mới (Demo Form & Binding 2 chiều)</h3>
+
+    <div style="margin-bottom: 15px;">
+      <label style="display: block; margin-bottom: 8px; font-weight: 600; color: #4a5568;">Nội dung câu hỏi mới:</label>
+      <input type="text" [(ngModel)]="newQuestionText" placeholder="Nhập thử nội dung câu hỏi vào đây..."
+             style="width: 100%; padding: 10px; border: 1px solid #cbd5e0; border-radius: 6px; box-sizing: border-box; font-size: 14px;">
+    </div>
+
+    <p style="color: #4a5568; font-size: 14px;">Dữ liệu trong code đang nhảy theo: <span style="color: #e53e3e; font-weight: bold;">{{ newQuestionText }}</span></p>
+
+    <button (click)="addQuestionDemo()"
+            style="background-color: #3498db; color: white; border: none; padding: 12px 20px; cursor: pointer; border-radius: 6px; font-size: 15px; font-weight: bold; width: 100%; transition: background 0.2s;">
+      Kích hoạt hành động Event (Thêm câu hỏi)
+    </button>
+  </div>
+
 </div>
